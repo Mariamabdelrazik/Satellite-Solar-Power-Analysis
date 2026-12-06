@@ -23,6 +23,7 @@ The project uses the following datasets:
 
 1. `RAW_Satellite_Power_Panel1_Panel2_May2024.csv`
 2. `All_spaceweather_5M.xlsx`
+ both are in data folder
 
 ## Project Workflow
 

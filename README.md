@@ -85,7 +85,6 @@ Statistical tests are also used to compare model performance.
 
 ## Repository Structure
 
-```text
 Satellite-Solar-Power-Analysis/
 │
 ├── data/
@@ -103,7 +102,13 @@ Satellite-Solar-Power-Analysis/
 │   └── Member3_Machine_Learning_Evaluation (4).ipynb
 │
 ├── results/
+│   ├── visualizations/
+│   └── model_comparison/
+│
 ├── presentation/
+│   ├── Satellite_Solar_Power_Final_Presentation.pdf
+│   └── Satellite_Solar_Power_Final_Presentation.pptx
+│
 ├── README.md
 └── requirements.txt
 ```
